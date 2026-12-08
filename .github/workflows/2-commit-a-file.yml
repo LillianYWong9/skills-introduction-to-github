@@ -9,6 +9,7 @@ on:
       - "my-first-branch"
     paths:
       - "PROFILE.md"
+      - "profile.md"
 
 permissions:
   contents: read
